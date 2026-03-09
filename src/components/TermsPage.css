@@ -1,0 +1,190 @@
+/* ===== Terms Page ===== */
+.terms-page {
+  background: #FFFFFF;
+  color: #111827;
+}
+
+/* Hero */
+.terms-hero {
+  background: #111827;
+  padding: 100px 0 48px;
+}
+
+.terms-hero-content {
+  max-width: 860px;
+}
+
+.terms-hero-title {
+  color: #FFFFFF;
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.terms-hero-subtitle {
+  color: #9CA3AF;
+  font-size: 0.9375rem;
+  margin: 0;
+}
+
+/* Cuerpo del documento */
+.terms-body {
+  padding: 60px 0 80px;
+}
+
+.terms-container {
+  max-width: 860px;
+}
+
+/* Sección individual */
+.terms-section {
+  margin-bottom: 2.5rem;
+}
+
+.terms-section p {
+  color: #374151;
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+.terms-section p:last-child {
+  margin-bottom: 0;
+}
+
+/* Título de sección con número */
+.terms-section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.terms-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2rem;
+  height: 2rem;
+  background: #F78700;
+  color: #FFFFFF;
+  font-size: 0.875rem;
+  font-weight: 700;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+/* Subtítulo (5.1, 5.2) */
+.terms-subsection-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1F2937;
+  margin: 1.25rem 0 0.5rem;
+}
+
+/* Listas */
+.terms-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.terms-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.625rem;
+  color: #374151;
+  line-height: 1.6;
+  padding-left: 0.25rem;
+}
+
+.terms-list li::before {
+  content: '';
+  display: block;
+  width: 6px;
+  height: 6px;
+  background: #F78700;
+  border-radius: 50%;
+  margin-top: 0.55rem;
+  flex-shrink: 0;
+}
+
+/* Separador de bloque temático */
+.terms-divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 3rem 0 2.5rem;
+}
+
+.terms-divider::before,
+.terms-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #E5E7EB;
+}
+
+.terms-divider span {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #F78700;
+  white-space: nowrap;
+}
+
+/* Bloque de aceptación final */
+.terms-acceptance {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: #FFF7ED;
+  border: 1px solid #FED7AA;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  margin-top: 3rem;
+}
+
+.terms-acceptance svg {
+  color: #F78700;
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+}
+
+.terms-acceptance p {
+  color: #92400E;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .terms-hero {
+    padding: 90px 0 36px;
+  }
+  .terms-hero-title {
+    font-size: 2rem;
+  }
+  .terms-body {
+    padding: 40px 0 60px;
+  }
+  .terms-section-title {
+    font-size: 1.125rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .terms-hero-title {
+    font-size: 1.625rem;
+  }
+  .terms-divider span {
+    font-size: 0.6875rem;
+  }
+}
